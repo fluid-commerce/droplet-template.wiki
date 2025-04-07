@@ -2,9 +2,40 @@
 -----
 > 1. [Overview](#overview)
 > 2. [Prerequisites](#prerequisites)
+> 3. [Key directories and files]
 
 -----
 ## Overview
 The Droplet Template is a Rails 8 application designed to serve as a starting point for creating third-party integrations (called "droplets") for the Fluid software platform platform. This template provides the basic structure and features for creating and managing a Droplet.
 
-## Prerequisites
+### Prerequisites
+
+- Ruby 3.4+ (recommended: 3.4.2)
+- Rails 8.0+ (recommended: 8.0.2)
+- PostgreSQL 17+
+- Node.js 23.8+
+- Yarn 4.7+
+- Redis 7.0+
+- Git
+
+### Key directories and files
+
+- **`app/clients/`** - Client libraries for communicating with the main platform
+  - `fluid_client.rb` - Main client for the platform
+  - `fluid/droplets.rb` - Module included in the Fluid client that handles the droplet resource
+
+- **`app/frontend/`** - Frontend assets using React and TypeScript
+  - `components/` - Reusable React components
+  - `entrypoints/` - Entry points for each page
+  - `lib/` - Utility functions and helpers
+  - `fontawesome.js` - Font Awesome configuration
+
+- **`app/permissions/`** - Role-based permission system
+  - `ability.rb` - CanCanCan ability definitions
+  - `admin_permissions.rb` - Admin-specific permissions
+  - `permission_set.rb` - Base class for permission sets
+
+- **Configuration Files**
+  - `tailwind.config.js` - Tailwind CSS configuration
+  - `vite.config.js` - Vite bundler configuration
+  - `docker-compose.yml` - Docker Compose configuration
