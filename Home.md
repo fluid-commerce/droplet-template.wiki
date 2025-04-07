@@ -2,7 +2,7 @@
 -----
 > 1. [Overview](#overview)
 > 2. [Prerequisites](#prerequisites)
-> 3. [Key directories and files]
+> 3. [Key directories and files](#key-directories-and-files)
 
 -----
 ## Overview
