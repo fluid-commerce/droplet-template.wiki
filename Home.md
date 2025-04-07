@@ -4,6 +4,7 @@
 > 2. [Prerequisites](#prerequisites)
 > 3. [Key directories and files](#key-directories-and-files)
 > 4. [Installation](#installation)
+> 5. [Testing](#testing)
 
 -----
 ## Overview
@@ -41,7 +42,7 @@ The Droplet Template is a Rails 8 application designed to serve as a starting po
   - `vite.config.js` - Vite bundler configuration
   - `docker-compose.yml` - Docker Compose configuration
 
-### Installation
+## Installation
 1. Clone the repository
 ```bash
 git clone git@github.com:fluid-commerce/droplet-template.git
@@ -61,3 +62,23 @@ bin/rails db:prepare
 bin/dev
 ```
 This will start both the Rails server and the Vite development server for frontend assets.
+
+## Testing
+The template includes a comprehensive test suite using Minitest for Ruby code and Jest for JavaScript/TypeScript components.
+
+**Run the Ruby tests with:**
+```bash
+rails test
+```
+The test suite includes:
+
+Model tests in `test/models/`<br>
+Controller tests in `test/controllers/`<br>
+Client tests in `test/clients/`<br>
+Permission tests in `test/permissions/`<br>
+
+**Run the JavaScript tests with:***
+```bash
+yarn test
+```
+JavaScript tests are adjacent to the files they are testing. Frontend tests are configured with Jest as specified in `jest.config.json`.
