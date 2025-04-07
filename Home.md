@@ -42,3 +42,22 @@ The Droplet Template is a Rails 8 application designed to serve as a starting po
   - `docker-compose.yml` - Docker Compose configuration
 
 ### Installation
+1. Clone the repository
+```bash
+git clone git@github.com:fluid-commerce/droplet-template.git
+cd droplet-template
+```
+2. Install the dependencies
+```bash
+bundle install
+yarn install
+```
+3. Set up the database
+```bash
+bin/rails db:prepare
+```
+4. Start the development server using the included development scripts
+```bash
+bin/dev
+```
+This will start both the Rails server and the Vite development server for frontend assets.
