@@ -6,6 +6,7 @@
 > 4. [Installation](#installation)
 > 5. [Testing](#testing)
 > 6. [Frontend development](#frontend-development)
+> 7. [Further resources](#further-resources)
 
 -----
 ## Overview
@@ -106,3 +107,11 @@ Integration with Rails via the `vite-rails` gem
 
 **Font Awesome**<br>
 Font Awesome 6.7.2 is included for icons, configured in `app/frontend/fontawesome.js`.
+
+## Further resources
+
+[Rails 8 Documentation](https://guides.rubyonrails.org/)<br>
+[Tailwind CSS Documentation](https://tailwindcss.com/docs)<br>
+[TypeScript Documentation](https://www.typescriptlang.org/docs/)<br>
+[React Documentation](https://react.dev/reference/react)<br>
+[Vite Documentation](https://vitejs.dev/guide/)
