@@ -9,7 +9,7 @@
 ## Overview
 The Droplet Template is a Rails 8 application designed to serve as a starting point for creating third-party integrations (called "droplets") for the Fluid software platform platform. This template provides the basic structure and features for creating and managing a Droplet.
 
-### Prerequisites
+## Prerequisites
 
 - Ruby 3.4+ (recommended: 3.4.2)
 - Rails 8.0+ (recommended: 8.0.2)
@@ -19,7 +19,7 @@ The Droplet Template is a Rails 8 application designed to serve as a starting po
 - Redis 7.0+
 - Git
 
-### Key directories and files
+## Key directories and files
 
 - **`app/clients/`** - Client libraries for communicating with the main platform
   - `fluid_client.rb` - Main client for the platform
