@@ -3,6 +3,7 @@
 > 1. [Overview](#overview)
 > 2. [Prerequisites](#prerequisites)
 > 3. [Key directories and files](#key-directories-and-files)
+> 4. [Installation](#installation)
 
 -----
 ## Overview
@@ -39,3 +40,5 @@ The Droplet Template is a Rails 8 application designed to serve as a starting po
   - `tailwind.config.js` - Tailwind CSS configuration
   - `vite.config.js` - Vite bundler configuration
   - `docker-compose.yml` - Docker Compose configuration
+
+### Installation
