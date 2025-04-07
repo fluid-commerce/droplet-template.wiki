@@ -87,21 +87,22 @@ JavaScript tests are adjacent to the files they are testing. Frontend tests are 
 ## Frontend development
 
 The template uses modern frontend tools for a responsive and interactive UI:
-**Tailwind CSS**
+
+**Tailwind CSS**<br>
 Tailwind CSS 4.0 is configured and ready to use for styling. The configuration can be found in `tailwind.config.js`.
 
-**React with TypeScript**
+**React with TypeScript**<br>
 React components are written in TypeScript for type safety and better developer experience. The template includes:
 
 TypeScript configuration in `tsconfig.json` and `tsconfig.node.json`<br>
 React components in `app/frontend/components/`<br>
 React entrypoints in `app/frontend/entrypoints/`<br>
 
-**Vite for Asset Bundling**
+**Vite for Asset Bundling**<br>
 Vite is used for fast frontend development and efficient bundling:
 
-Configuration in `vite.config.js`
+Configuration in `vite.config.js`<br>
 Integration with Rails via the `vite-rails` gem
 
-**Font Awesome**
+**Font Awesome**<br>
 Font Awesome 6.7.2 is included for icons, configured in `app/frontend/fontawesome.js`.
