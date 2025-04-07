@@ -5,6 +5,7 @@
 > 3. [Key directories and files](#key-directories-and-files)
 > 4. [Installation](#installation)
 > 5. [Testing](#testing)
+> 6. [Frontend development](#frontend-development)
 
 -----
 ## Overview
@@ -82,3 +83,25 @@ Permission tests in `test/permissions/`<br>
 yarn test
 ```
 JavaScript tests are adjacent to the files they are testing. Frontend tests are configured with Jest as specified in `jest.config.json`.
+
+## Frontend development
+
+The template uses modern frontend tools for a responsive and interactive UI:
+**Tailwind CSS**
+Tailwind CSS 4.0 is configured and ready to use for styling. The configuration can be found in `tailwind.config.js`.
+
+**React with TypeScript**
+React components are written in TypeScript for type safety and better developer experience. The template includes:
+
+TypeScript configuration in `tsconfig.json` and `tsconfig.node.json`<br>
+React components in `app/frontend/components/`<br>
+React entrypoints in `app/frontend/entrypoints/`<br>
+
+**Vite for Asset Bundling**
+Vite is used for fast frontend development and efficient bundling:
+
+Configuration in `vite.config.js`
+Integration with Rails via the `vite-rails` gem
+
+**Font Awesome**
+Font Awesome 6.7.2 is included for icons, configured in `app/frontend/fontawesome.js`.
