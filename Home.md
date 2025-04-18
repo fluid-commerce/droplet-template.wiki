@@ -7,7 +7,7 @@
 > 5. [Testing](#testing)
 > 6. [Frontend development](#frontend-development)
 > 7. [Further resources](#further-resources)
-> 8. [Developer Local Testing Instructions](#local-testing)
+> 8. [Developer Local Testing Instructions](#developer-local-testing-instructions)
 
 -----
 ## Overview
